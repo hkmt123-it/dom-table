@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+        table {
+            font-family: roboto;
+        }
+
+        table {
+            border-collapse: collapse;
+        }
+
+        th {
+            background-color: blueviolet;
+            color: #fff;
+            padding: 8px 3px;
+        }
+
+        tr:nth-child(odd) {
+            background: #ccc;
+        }
+
+        td,
+        div {
+            padding: 6px 3px;
+            border: 1px solid rgba(49, 49, 49, 0)
+        }
+    </style>
+</head>
+
+<body class="h-screen flex justify-center items-center">
+    <table class="w-[15%] ">
+        <thead>
+            <tr>
+                <th id="nameBtn">Name <div
+                        class="bg-gray-500 rounded-full px-4 py-1 text-white text-sm font-medium mx-auto w-fit" class="sortBtn">
+                        Sort
+                    </div>
+                </th>
+                <th>Ticker <div
+                        class="bg-gray-500 rounded-full px-4 py-1 text-white text-sm font-medium mx-auto w-fit" class="sortBtn">
+                        Sort
+                    </div></th>
+                <th>Value <div
+                        class="bg-gray-500 rounded-full px-4 py-1 text-white text-sm font-medium mx-auto w-fit" class="sortBtn">
+                        Sort
+                    </div></th>
+                <th>Change <div
+                        class="bg-gray-500 rounded-full px-4 py-1 text-white text-sm font-medium mx-auto w-fit" class="sortBtn">
+                        Sort
+                    </div></th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+
+    </table>
+    <script src="./main.js"></script>
+</body>
+
+</html>
